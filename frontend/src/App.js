@@ -7,7 +7,7 @@ function App() {
   const getMessage = async () => {
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:8000/api/message');
+      const response = await fetch('https://backend.codetokloud.com/api/data');
 
       const data = await response.json();
       setMessage(data.message);
